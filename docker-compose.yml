@@ -1,0 +1,15 @@
+services:
+  api:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: dokan-vara-api
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      PORT: "4000"
+      # Set MONGODB_URI and JWT_SECRET in Dokploy's Environment panel
+      # (never commit real values to this repo).
+      MONGODB_URI: ${MONGODB_URI:?MONGODB_URI required}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET required}
