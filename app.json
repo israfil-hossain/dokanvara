@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Dokan Vara",
+    "slug": "dokan-vara",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "dokanvara",
+    "description": "Dokan Vara — shop rent, billing and collection management for shop owners and their renters, with monthly bills and WhatsApp invoices/reminders.",
+    "primaryColor": "#0d6b4e",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.flowentech.dokanvara",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/icon.png"
+    },
+    "android": {
+      "package": "com.flowentech.dokanvara",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0d6b4e"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Dokan Vara needs access to your photos only so you can choose your store logo in Settings."
+        }
+      ],
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0d7c59"
+        }
+      ]
+    ]
+  }
+}

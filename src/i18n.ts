@@ -1,0 +1,25 @@
+export type Lang = 'en' | 'bn';
+const D: Record<string, [string, string]> = {
+  id: ['Email or phone', 'ইমেইল বা ফোন'], pw: ['Password / PIN', 'পাসওয়ার্ড / পিন'], login: ['Log in', 'লগইন'], out: ['Log out', 'লগআউট'],
+  dash: ['Home', 'হোম'], renters: ['Renters', 'ভাড়াটিয়া'], collect: ['Collect', 'আদায়'], notes: ['Notes', 'নোট'], set: ['Settings', 'সেটিংস'],
+  billed: ['Billed', 'মোট বিল'], collected: ['Collected', 'আদায়কৃত'], due: ['Outstanding', 'বকেয়া'], rent: ['Rent', 'ভাড়া'], elec: ['Electricity', 'বিদ্যুৎ বিল'],
+  other: ['Other bills', 'অন্যান্য'], paid: ['Paid', 'পরিশোধ'], save: ['Save', 'সংরক্ষণ'], inv: ['Send invoice', 'ইনভয়েস পাঠান'], rem: ['Send reminder', 'রিমাইন্ডার পাঠান'],
+  name: ['Name', 'নাম'], shop: ['Shop', 'দোকান'], phone: ['WhatsApp number', 'হোয়াটসঅ্যাপ নম্বর'], pin: ['Login PIN', 'লগইন পিন'], add: ['Add', 'যোগ করুন'],
+  title: ['Title', 'শিরোনাম'], text: ['Note', 'নোট'], admins: ['Admins', 'অ্যাডমিন'], total: ['Total', 'মোট'], month: ['Monthly report', 'মাসিক রিপোর্ট'],
+  lang: ['Language', 'ভাষা'], mine: ['My bills', 'আমার বিল'], del: ['Delete', 'মুছুন'], active: ['Active', 'সক্রিয়'], users: ['Users', 'ব্যবহারকারী'],
+  na: ['New admins', 'নতুন অ্যাডমিন'], nr: ['New renters', 'নতুন ভাড়াটিয়া'], unpaid: ['Unpaid', 'বাকি'], partial: ['Partial', 'আংশিক'],
+  email: ['Email', 'ইমেইল'], brand: ['Shop / store name', 'দোকান / স্টোরের নাম'],
+  sup: ['Sign up', 'সাইন আপ'], sowner: ['New shop owner? Create account', 'নতুন দোকানের মালিক? অ্যাকাউন্ট তৈরি করুন'],
+  haveacc: ['Already have an account? Log in', 'অ্যাকাউন্ট আছে? লগইন করুন'],
+  pending: ['Account created! Please wait for superadmin approval, then log in.', 'অ্যাকাউন্ট তৈরি হয়েছে! সুপারঅ্যাডমিনের অনুমোদনের পর লগইন করুন।'],
+  tagline: ['Shop rent & bills, made simple', 'দোকানের ভাড়া ও বিল — সহজভাবে'], wlogin: ['Welcome back', 'আবার স্বাগতম'],
+  logo: ['Store logo', 'দোকানের লোগো'], changeLogo: ['Change logo', 'লোগো পরিবর্তন করুন'], removeLogo: ['Remove logo', 'লোগো সরান'],
+  saved: ['Settings saved', 'সেটিংস সংরক্ষিত হয়েছে'],
+  dues: ['Renters with dues', 'বকেয়া ভাড়াটিয়া'], monthlyRent: ['Monthly rent', 'মাসিক ভাড়া'], legend: ['Light = billed · Dark = collected', 'হালকা = বিল · গাঢ় = আদায়'],
+  wholeYear: ['Whole year', 'পুরো বছর'], thisMonth: ['This month', 'এই মাস'], bills: ['Bills', 'বিল'], profile: ['Profile', 'প্রোফাইল'],
+  back: ['Back', 'ফিরে যান'], remains: ['Remains', 'বাকি'], nodues: ['No dues — all collected!', 'কোনো বকেয়া নেই — সব আদায় হয়েছে!'], nobills: ['No bills yet', 'এখনো কোনো বিল নেই'],
+  privacy: ['Privacy Policy', 'গোপনীয়তা নীতি'], terms: ['Terms of Use', 'ব্যবহারের শর্তাবলি'],
+  delacc: ['Delete my account', 'আমার অ্যাকাউন্ট মুছুন'], delwarn: ['This permanently deletes your account and all data under it. This cannot be undone.', 'এটি আপনার অ্যাকাউন্ট ও সমস্ত তথ্য স্থায়ীভাবে মুছে ফেলবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।'],
+  delconfirm: ['Delete permanently', 'স্থায়ীভাবে মুছুন'], cancel: ['Cancel', 'বাতিল'], danger: ['Danger zone', 'বিপজ্জনক অঞ্চল'], legal: ['Legal', 'আইনি'],
+};
+export const t = (l: Lang, k: string) => (D[k] ? D[k][l === 'bn' ? 1 : 0] : k);
