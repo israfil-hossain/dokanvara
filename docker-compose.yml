@@ -9,7 +9,14 @@ services:
       - "4000:4000"
     environment:
       PORT: "4000"
-      # Set MONGODB_URI and JWT_SECRET in Dokploy's Environment panel
-      # (never commit real values to this repo).
+      # Set MONGODB_URI and JWT_SECRET in Dokploy's Environment panel (never commit real values).
+      # MONGODB_URI host must be the Dokploy Mongo service name on dokploy-network,
+      # e.g. mongodb://USER:PASSWORD@dokanvara-dokanvara-e15yfd:27017/?authSource=admin&directConnection=true
       MONGODB_URI: ${MONGODB_URI:?MONGODB_URI required}
       JWT_SECRET: ${JWT_SECRET:?JWT_SECRET required}
+    networks:
+      - dokploy-network
+
+networks:
+  dokploy-network:
+    external: true
